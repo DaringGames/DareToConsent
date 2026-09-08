@@ -13,3 +13,5 @@ Run
 Notes
 - No database; room state in memory until server restarts.
 - Logs contain room and player IDs for debugging only.
+
+Production hosting: shared Lightsail server with Nginx and PM2. Configure the SSH host, key path and domain in the git-ignored root `.env`; see `../env.example`. The shared [operations guide](https://github.com/dacoinminster/PoliticianMadlibs/blob/main/ops/HOSTING.md) documents backups and recovery. Room state remains in memory across normal requests and resets on process restart.

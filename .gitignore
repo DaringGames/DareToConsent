@@ -753,3 +753,10 @@ Thumbs.db
 # TypeScript
 *.tsbuildinfo
 CheatSheetAWS.txt
+
+# Private operational notes and credentials
+/handoff.md
+*.pem
+*.key
+*.dump
+*.sql.gz

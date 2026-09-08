@@ -57,11 +57,15 @@ async function uploadTinyAvatar(page) {
     el.dispatchEvent(new Event('input', { bubbles:true }));
   });
   await page.getByRole('button', { name: 'Use Photo' }).click();
-  await expect(page.locator('.profile-toggle .avatar img')).toHaveAttribute('src', /avatar-cache/);
+  const avatar = page.locator('.profile-toggle .avatar img');
+  await expect(avatar).toHaveAttribute('src', /avatar-cache|https:\/\/worstinworld-assets-prod\.s3\.us-west-2\.amazonaws\.com\/img\/dtc-selfies\//);
+  await expect.poll(() => avatar.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
 }
 
 async function joinRoom(page, code, name) {
   await page.goto(`/#${code}`);
+  // Wait for the asynchronous room preview before filling the profile form.
+  await expect(page.locator('.setup-screen > p')).toContainText('Alice');
   await expect(page.locator('#join-name')).toBeVisible();
   await page.locator('#join-name').fill(name);
   await page.getByRole('button', { name: 'Join', exact: true }).click();

@@ -2,11 +2,10 @@
 # DareToConsent Online — Deployment script
 #
 # Environment and AWS stack context (non-secret, from ops cheat sheet):
-# - AWS Account: 607100099518
 # - Region: us-west-2
 # - AWS CLI profile: worst-prod (SSO)
-# - EC2: Amazon Linux 2023 arm64 (t4g.micro) at Elastic IP 54.70.251.49 behind Nginx; PM2 runs Node 20.x app
-# - RDS: PostgreSQL 16.x (private; only reachable from EC2 SG on 5432; use strict TLS with RDS CA; DO NOT add sslmode=require)
+# - Lightsail: Amazon Linux 2023 x86_64 (1 GB) at static IP 32.189.104.133; Nginx + PM2 + Node 20.x
+# - Madlibs PostgreSQL 16 is local with verified TLS; DTC room state stays in memory.
 # - S3: worstinworld-assets-prod (public GET for img/*; EC2 IAM permits PutObject to img/*)
 # - SSM: parameters under /worst-prod/... (create a per-project namespace)
 # Guardrails:
@@ -15,7 +14,7 @@
 #
 # Private/local values are loaded from .env (git-ignored). Recommended keys:
 #   EC2_SSH_KEY_PATH=/Users/you/.ssh/your-key.pem
-#   DEFAULT_REMOTE=ec2-user@54.70.251.49
+#   DEFAULT_REMOTE=ec2-user@32.189.104.133
 #   DEFAULT_DOMAIN=daretoconsent.com
 #   APP_DIR=/opt/daretoconsent
 #   APP_HOST=127.0.0.1
@@ -29,7 +28,7 @@
 # Or relying on .env defaults:
 #   ./deploy.sh
 # Optional:
-#   SSH_OPTS="-i ~/.ssh/id_aws -o StrictHostKeyChecking=no" ./deploy.sh ec2-user@54.70.251.49 daretoconsent.com
+#   SSH_OPTS="-i ~/.ssh/id_aws -o StrictHostKeyChecking=no" ./deploy.sh ec2-user@32.189.104.133 daretoconsent.com
 #   APP_DIR=/opt/daretoconsent
 set -euo pipefail
 
