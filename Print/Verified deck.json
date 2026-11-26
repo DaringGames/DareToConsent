@@ -1,0 +1,21 @@
+{
+  "pdf": "/Volumes/NUC Shared Projects/VM Projects/DareToConsent/original assets/2026 redesign/Print/HomePrinting-full-quality.pdf",
+  "sha256": "f949ea0ed049ff19d1a7c98cb0ec1ede28dee9a82fcd56cdf5e93ef100996ad4",
+  "pages": 12,
+  "cards": 54,
+  "placements_verified": 108,
+  "unique_full_resolution_images": 72,
+  "all_image_pixels_match_png_sources": true,
+  "output_ppi": 800,
+  "card_size_inches": [
+    2.5,
+    3.5
+  ],
+  "paper_inches": [
+    8.5,
+    11
+  ],
+  "duplex": "long edge; backs mirrored horizontally",
+  "same_color_consent_adjacencies": 0,
+  "all_17_triplets_on_single_sheets": true
+}

@@ -2,8 +2,8 @@
   "name": "Dare to Consent",
   "short_name": "Consent",
   "id": "/?source=pwa",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/playonline",
+  "scope": "/playonline",
   "display": "standalone",
   "description": "A playful, consent-forward party game you can print or play online.",
   "icons": [

@@ -1,0 +1,519 @@
+{
+  "pairs_verified": 72,
+  "native_export_ppi": 800,
+  "trim_size": [
+    2000,
+    2800
+  ],
+  "bleed_size": [
+    2192,
+    2992
+  ],
+  "bleed_inset_px": 96,
+  "checks": [
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Black.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Black.png",
+      "rgb_sha256": "5803c31a367c80b2c7d07c37eb5d3f824dcdb7fc94201f7c47a58d0e41730e21",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Blue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Blue.png",
+      "rgb_sha256": "ca90c35d72d69dd1513e824f2dfb5bd1f149222101e82b1b53fd5dd8ae853598",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Brown.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Brown.png",
+      "rgb_sha256": "d8cf1fa72f53be4608353d546d5d79d18f2e5563dd437340ee7e159c2229fded",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/DkBlue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/DkBlue.png",
+      "rgb_sha256": "89b3249e6f01b9e0820120d9f7033e46a8abd6b05f5ff78b639f504b44ea3aef",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/DkGreen.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/DkGreen.png",
+      "rgb_sha256": "6a92b2b05c007c2de1f7b4fddad74548162abea902a0ae1c699d7beed2f3c742",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/DkRed.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/DkRed.png",
+      "rgb_sha256": "6d8ee6fe249f873d2a723d1d9f2a9279686feb9c64f660360461739bdc09868f",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Green.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Green.png",
+      "rgb_sha256": "b53d8c8c44c937cd24c7285dbe533577ec9f47edbeb4aad934a75b22002f5069",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Grey.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Grey.png",
+      "rgb_sha256": "f1be39c3fe02a00561f0fe21380a439fdb866aee29026c4ece593304e7244828",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Lavender.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Lavender.png",
+      "rgb_sha256": "681c78b59b431164b1bc7f32377337b29a578a766114001e56e951ee46c6ec78",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/LtBlue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/LtBlue.png",
+      "rgb_sha256": "84cec6977e7221ed32c9b73825d88343d97453f0479111c6449c8e8099346765",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Orange.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Orange.png",
+      "rgb_sha256": "319ac64e6acdf4f47991e020642962c0a6be473689faebb1114312b92d317b3a",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Pink.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Pink.png",
+      "rgb_sha256": "83a31c5c900d4804d0e8268f61e1330503a37c2712d7fab0e88ca462fe17c824",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Purple.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Purple.png",
+      "rgb_sha256": "a2d3683f4cdeb17ebed763d65919392cc9ef85647701714d488cc3b68e00b903",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Red.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Red.png",
+      "rgb_sha256": "e3deb6dee52cf8dbe08a122e337548d8255b29c3557badf7a38dc9e032dbc755",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Silver.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Silver.png",
+      "rgb_sha256": "f2a5c1b737b0dfb067a2ae3dedc148f23fefa8819850f1ac5b310df0e847ff61",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/White.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/White.png",
+      "rgb_sha256": "44969412ef275fb10125addf10e27c3dbb22c98caec4c65ba02e457e4a4890ac",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Card Backs (3 of each)/Yellow.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Yellow.png",
+      "rgb_sha256": "de6c2238707e8304e22bf575c8e2929d55404a56d1a5100be01dc5ea331efbad",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Black.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Black.png",
+      "rgb_sha256": "54cc9a517e7a8a760d52a9dd1f7f0cd39bf12dc72c2b84eb9ccd3447c8b0d425",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Blue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Blue.png",
+      "rgb_sha256": "34067be6976672a58fd1ecb9931a6b6853912070ac081b0a1fb93a8bc66c5e5e",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Brown.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Brown.png",
+      "rgb_sha256": "e9efe50bce2995e8cbb1e55a62174da7738de65dd431ffd745da304f63f634ce",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/DkBlue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/DkBlue.png",
+      "rgb_sha256": "48fca191cb13433c96e5a804e8eacfdf89a60d72481364b354cb287c2b3e81cf",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/DkGreen.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/DkGreen.png",
+      "rgb_sha256": "e768ea000d5ace2223f1aea739615962b43338e6f0ea5bb40d820580fcf2c427",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/DkRed.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/DkRed.png",
+      "rgb_sha256": "aa8bf86492644d04ccf2202f410c9f04d0625831073fc6bb724a3bc2798f4b98",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Green.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Green.png",
+      "rgb_sha256": "e2eff0001da62cbe84a9019df460fc680a6c63ee317628ff6d1188e038a4e3a3",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Grey.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Grey.png",
+      "rgb_sha256": "4c937af12f2632361dc59c6448d895d6f0a39943e8a8f8a2d00495aa23970de5",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Lavender.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Lavender.png",
+      "rgb_sha256": "c5bd6792f57e04698a05140688f80fd19d04eb6371e97cc8e945a1f2fa09f4a6",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/LtBlue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/LtBlue.png",
+      "rgb_sha256": "6c93a06399a0ec1b1a519ae4d4be05342abf189d11a1bea238d355abcb388a19",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Orange.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Orange.png",
+      "rgb_sha256": "674cfbbe0b5fca24fc87c5d152b19918acda26ede978d42ec8139d51c929d298",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Pink.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Pink.png",
+      "rgb_sha256": "9468f43d2b69a853ed871f28b8a96963a444a1b4eba33f1754b35685c28ae88a",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Purple.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Purple.png",
+      "rgb_sha256": "240b731cccd7e87d245e8e436acadf42a976df148337b61aa7885fb1f41a7f8c",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Red.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Red.png",
+      "rgb_sha256": "c8e5433ade97042946ad90f82e1e41c9feb3a28a2fb9e4ed19ce6b677827d077",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Silver.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Silver.png",
+      "rgb_sha256": "77a11bf7084dc0035fc02091b1c1fb785a5ef8e6197cd2f2a4b4f4d2c63dfbc6",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/White.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/White.png",
+      "rgb_sha256": "c932c55972afbf9262166b6f995b34ac223bfbed500aec7fa23760798f701455",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Heck Yes Cards/Yellow.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Yellow.png",
+      "rgb_sha256": "6b1bb514c89484d62323b7975e52e6d1e35bad0353a263b0ef2e413164e6035c",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Black.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Black.png",
+      "rgb_sha256": "ab6e26fcc84887e1fb5e6958da3a7cdd8f58209da0e253622654df5eca07ab6f",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Blue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Blue.png",
+      "rgb_sha256": "5931efd7d6eed7ce3860b52b18f5976fd126aefeae557fbc54f3c95c46fbe056",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Brown.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Brown.png",
+      "rgb_sha256": "de9c828ad1ba61ac5fce821da831ff195106124f6907cd69ce30109b9a3bf829",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/DkBlue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/DkBlue.png",
+      "rgb_sha256": "2f436df01fac73a1b728a0bbcbb0d502e5dc1160bbdde4cc51051a176218791b",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/DkGreen.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/DkGreen.png",
+      "rgb_sha256": "840adbb4f5757bc3edfd9c6bdca97d4885371552bafabea4554e6d5b51fd2924",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/DkRed.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/DkRed.png",
+      "rgb_sha256": "1bb4e47bdc1c9068b3c0fb8c99cf776c55b4ac3737b6971528b00026149fc782",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Green.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Green.png",
+      "rgb_sha256": "7a771b219575057fc207e84eeadfdac4998c236d38cb5b1a8817955a21c335b5",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Grey.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Grey.png",
+      "rgb_sha256": "fe8eeea1982a500140eb24ad9a29f3782e81ebca1a94acf69792ec6921ad2fb8",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Lavender.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Lavender.png",
+      "rgb_sha256": "cd6632f03b6ab2ea5cb37551686e729ff13f824c9a7ebc98b943980395dcb847",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/LtBlue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/LtBlue.png",
+      "rgb_sha256": "55da8541dba25465167432cffe5ba39b7809d9b777cf2d9ea3da7b85d2cca259",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Orange.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Orange.png",
+      "rgb_sha256": "baeb8a0ee742a426a1b56e7d389dbcddbed496ebbca2c70b39edceafd5e3a307",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Pink.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Pink.png",
+      "rgb_sha256": "184a217d72d52f3c0287fe68b25a9f4f8dc5c72c5d4c7b8884ba72bbcf86d772",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Purple.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Purple.png",
+      "rgb_sha256": "e93b04d7e9410238ae454c5fc375852647ef4d55eef70dcfb0f9e7cb9e18c357",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Red.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Red.png",
+      "rgb_sha256": "4d4ec42f2a9fc7c4f9753cdc0a6397e18c9d596f13ea6bd812b998dd984e6080",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Silver.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Silver.png",
+      "rgb_sha256": "b4e111046e6f09479d89ac2e2c1b288fd4bd9cb51dfc215660533707b5a900f2",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/White.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/White.png",
+      "rgb_sha256": "56b85281a2d73e6183bc7cf2e1b68c5303719f5b69f639afee072b42b355e6aa",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/No Thanks Cards/Yellow.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Yellow.png",
+      "rgb_sha256": "14383a6fd952cf36667143bd38819e86d937c2b0b9fb29f1995798ec4b24aee3",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Black.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Black.png",
+      "rgb_sha256": "7da7c01a8b0adb452874e067efdc9c59c00fe01c52c7f73aa5794ad0f3c66adc",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Blue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Blue.png",
+      "rgb_sha256": "085d45ad6e31da5b7517ad3c11511af9567cece3a0b5fd0d9b3d506c94ba6692",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Brown.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Brown.png",
+      "rgb_sha256": "7c18c60a8559df05aca94c97c625c23237e70185e127be139915014f36132323",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/DkBlue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/DkBlue.png",
+      "rgb_sha256": "b4a8959c7463a33f1a6d0b36441d1e5b5006e6bb73e00e747ada0dc23b8bb1f8",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/DkGreen.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/DkGreen.png",
+      "rgb_sha256": "92151c6ac4186c0d0026a2d831b07da54ec44d480fba41d7d027a5daf98aaa59",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/DkRed.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/DkRed.png",
+      "rgb_sha256": "b1964c883357c39c4a5014dda77a9b35a738ec048c33d6d8c7804ca72d3b0dcf",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Green.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Green.png",
+      "rgb_sha256": "9216941db9560f721b3e1496a9d2608ae0104d3d0d0f7035650d3a96c43efe1e",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Grey.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Grey.png",
+      "rgb_sha256": "a8f652c0f02090af6dba7c9a107b56052c426acf6e93e635807bb8ec5c77ddaa",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Lavender.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Lavender.png",
+      "rgb_sha256": "60c6cac2c4fdf7ee4302a22bfbad380b388c8467bdfeeae4f967c931cc582ff9",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/LtBlue.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/LtBlue.png",
+      "rgb_sha256": "38e057688675c793e155398c28745ead83e31e95340d70ab5f5fad02c64f0bd5",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Orange.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Orange.png",
+      "rgb_sha256": "d2776aad44ba8bf7098c1f50eb00d70068a97a38aab7c0a1d9badeac3a5fc2f7",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Pink.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Pink.png",
+      "rgb_sha256": "365997614ad968ceadf0f71b8d3a56f5f83e15418f70662a7c9319c6105fbf32",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Purple.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Purple.png",
+      "rgb_sha256": "5bc22797e6fef40ac1992edc10c1ef731cc73ceff1590b3b11b34cd3c9ac8c40",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Red.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Red.png",
+      "rgb_sha256": "6041211b7d7998df0579df6bc4e9c8cd9198cb940ff18024f182068cb2cb1bce",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Silver.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Silver.png",
+      "rgb_sha256": "b96419d3f813aba26086449a476b2b3c7f6d3b4aac9257f29aaf20ec934ffb67",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/White.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/White.png",
+      "rgb_sha256": "0a4c075ecab2e678055c3e2a255054649cc59cddd07fb084b5dde64598de7934",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Consent Cards/Yes Please Cards/Yellow.png",
+      "bleed": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Yellow.png",
+      "rgb_sha256": "d633c264c3fd7f3c8523e0aae871042b592f700a03501b1c4758a3d40f87d482",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Dare Menu Cards/DareMenuBack.png",
+      "bleed": "Cards/Dare Menu Cards/DareMenuBack-bleed.png",
+      "rgb_sha256": "f44ed799a4731cfaf69bd3c72bb7e0952d0f6bd7af9bad301e69ab158b45f68f",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Dare Menu Cards/DareMenuFront.png",
+      "bleed": "Cards/Dare Menu Cards/DareMenuFront-bleed.png",
+      "rgb_sha256": "f8bd6dffd65d86744a8effb69fee1cbd05e5de7561ed0e27cd30afe634a45d3b",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Text Cards/Dedication.png",
+      "bleed": "Cards/Text Cards - Full Bleed/Dedication.png",
+      "rgb_sha256": "216886a73d11d299988ea0f6229798e069ea01ef5b99581bf44bfd6c838ae10b",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    },
+    {
+      "trim": "Cards/Text Cards/Instructions.png",
+      "bleed": "Cards/Text Cards - Full Bleed/Instructions.png",
+      "rgb_sha256": "f9489e75b6c89afbc129512cc045fa917f2ff82a462f0ec3578d942eb23abd2e",
+      "exact_96px_inset_crop": true,
+      "opaque": true
+    }
+  ]
+}

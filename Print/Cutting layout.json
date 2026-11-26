@@ -1,0 +1,299 @@
+{
+  "method": "Exact best partition within upright Latin-square color layouts; all pose permutations; lower-quartile edge Delta-E76 averaged across fronts and mirrored backs; weak-edge penalty",
+  "duplex_flip": "long-edge",
+  "sampling": "0.02 inch trim-edge strips, 64 samples, lower quartile",
+  "legacy": {
+    "mean_edge_delta_e76": 11.724705377667501,
+    "minimum_edge_delta_e76": 3.4580161400658196,
+    "consent_same_color_adjacent_edges": 34
+  },
+  "optimized": {
+    "mean_edge_delta_e76": 24.41556311159239,
+    "minimum_edge_delta_e76": 10.790362094040448,
+    "consent_same_color_adjacent_edges": 0
+  },
+  "sheets": [
+    [
+      {
+        "id": 0,
+        "color": "Text",
+        "pose": null
+      },
+      {
+        "id": 12,
+        "color": "DkBlue",
+        "pose": "yes"
+      },
+      {
+        "id": 48,
+        "color": "White",
+        "pose": "yes"
+      },
+      {
+        "id": 13,
+        "color": "DkBlue",
+        "pose": "no"
+      },
+      {
+        "id": 49,
+        "color": "White",
+        "pose": "no"
+      },
+      {
+        "id": 1,
+        "color": "Menu",
+        "pose": null
+      },
+      {
+        "id": 50,
+        "color": "White",
+        "pose": "heck"
+      },
+      {
+        "id": 2,
+        "color": "Menu",
+        "pose": null
+      },
+      {
+        "id": 14,
+        "color": "DkBlue",
+        "pose": "heck"
+      }
+    ],
+    [
+      {
+        "id": 39,
+        "color": "Purple",
+        "pose": "yes"
+      },
+      {
+        "id": 51,
+        "color": "Yellow",
+        "pose": "yes"
+      },
+      {
+        "id": 3,
+        "color": "Black",
+        "pose": "yes"
+      },
+      {
+        "id": 4,
+        "color": "Black",
+        "pose": "no"
+      },
+      {
+        "id": 40,
+        "color": "Purple",
+        "pose": "no"
+      },
+      {
+        "id": 52,
+        "color": "Yellow",
+        "pose": "no"
+      },
+      {
+        "id": 53,
+        "color": "Yellow",
+        "pose": "heck"
+      },
+      {
+        "id": 5,
+        "color": "Black",
+        "pose": "heck"
+      },
+      {
+        "id": 41,
+        "color": "Purple",
+        "pose": "heck"
+      }
+    ],
+    [
+      {
+        "id": 15,
+        "color": "DkGreen",
+        "pose": "yes"
+      },
+      {
+        "id": 42,
+        "color": "Red",
+        "pose": "yes"
+      },
+      {
+        "id": 6,
+        "color": "Blue",
+        "pose": "yes"
+      },
+      {
+        "id": 43,
+        "color": "Red",
+        "pose": "no"
+      },
+      {
+        "id": 7,
+        "color": "Blue",
+        "pose": "no"
+      },
+      {
+        "id": 16,
+        "color": "DkGreen",
+        "pose": "no"
+      },
+      {
+        "id": 8,
+        "color": "Blue",
+        "pose": "heck"
+      },
+      {
+        "id": 17,
+        "color": "DkGreen",
+        "pose": "heck"
+      },
+      {
+        "id": 44,
+        "color": "Red",
+        "pose": "heck"
+      }
+    ],
+    [
+      {
+        "id": 30,
+        "color": "LtBlue",
+        "pose": "yes"
+      },
+      {
+        "id": 36,
+        "color": "Pink",
+        "pose": "yes"
+      },
+      {
+        "id": 9,
+        "color": "Brown",
+        "pose": "yes"
+      },
+      {
+        "id": 10,
+        "color": "Brown",
+        "pose": "no"
+      },
+      {
+        "id": 31,
+        "color": "LtBlue",
+        "pose": "no"
+      },
+      {
+        "id": 37,
+        "color": "Pink",
+        "pose": "no"
+      },
+      {
+        "id": 38,
+        "color": "Pink",
+        "pose": "heck"
+      },
+      {
+        "id": 11,
+        "color": "Brown",
+        "pose": "heck"
+      },
+      {
+        "id": 32,
+        "color": "LtBlue",
+        "pose": "heck"
+      }
+    ],
+    [
+      {
+        "id": 21,
+        "color": "Green",
+        "pose": "yes"
+      },
+      {
+        "id": 45,
+        "color": "Silver",
+        "pose": "yes"
+      },
+      {
+        "id": 18,
+        "color": "DkRed",
+        "pose": "yes"
+      },
+      {
+        "id": 46,
+        "color": "Silver",
+        "pose": "no"
+      },
+      {
+        "id": 19,
+        "color": "DkRed",
+        "pose": "no"
+      },
+      {
+        "id": 22,
+        "color": "Green",
+        "pose": "no"
+      },
+      {
+        "id": 20,
+        "color": "DkRed",
+        "pose": "heck"
+      },
+      {
+        "id": 23,
+        "color": "Green",
+        "pose": "heck"
+      },
+      {
+        "id": 47,
+        "color": "Silver",
+        "pose": "heck"
+      }
+    ],
+    [
+      {
+        "id": 24,
+        "color": "Grey",
+        "pose": "yes"
+      },
+      {
+        "id": 33,
+        "color": "Orange",
+        "pose": "yes"
+      },
+      {
+        "id": 27,
+        "color": "Lavender",
+        "pose": "yes"
+      },
+      {
+        "id": 34,
+        "color": "Orange",
+        "pose": "no"
+      },
+      {
+        "id": 28,
+        "color": "Lavender",
+        "pose": "no"
+      },
+      {
+        "id": 25,
+        "color": "Grey",
+        "pose": "no"
+      },
+      {
+        "id": 29,
+        "color": "Lavender",
+        "pose": "heck"
+      },
+      {
+        "id": 26,
+        "color": "Grey",
+        "pose": "heck"
+      },
+      {
+        "id": 35,
+        "color": "Orange",
+        "pose": "heck"
+      }
+    ]
+  ]
+}

@@ -35,7 +35,7 @@ for (let i = 0; i < players.length; i++) {
     ]
   });
   const page = context.pages()[0] || await context.newPage();
-  await page.goto(baseURL);
+  await page.goto(new URL('/playonline', baseURL).href);
   await page.locator('#join-name, #create-name').first().fill(players[i]).catch(() => {});
   contexts.push(context);
 }

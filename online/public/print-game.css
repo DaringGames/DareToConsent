@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  background: #fbf4e9;
+  color: #291b17;
+  font: 18px/1.6 system-ui, sans-serif;
+}
+
+main {
+  max-width: 50rem;
+  padding: clamp(1.25rem, 5vw, 3.5rem);
+  margin: auto;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  line-height: 1.15;
+  color: #672336;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 8vw, 4rem);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #672336;
+  text-underline-offset: .15em;
+}

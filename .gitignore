@@ -760,3 +760,23 @@ CheatSheetAWS.txt
 *.key
 *.dump
 *.sql.gz
+
+# Private source artwork and archived editions
+/original assets/
+
+# Lossless master and platform-specific upload copies stay under original assets.
+# Finder/SMB metadata
+.DS_Store
+._*
+
+/Publication audit.md
+
+/Rollout checklist.md
+
+/models_tested.md
+
+# Python build artifacts
+__pycache__/
+*.pyc
+
+/Quality review.md

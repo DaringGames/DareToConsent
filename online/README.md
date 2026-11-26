@@ -8,7 +8,7 @@ Overview
 Run
 - npm install
 - npm start
-- Open http://localhost:3001
+- Open http://localhost:3001/playonline to play or http://localhost:3001/ for the print edition.
 
 Notes
 - No database; room state in memory until server restarts.

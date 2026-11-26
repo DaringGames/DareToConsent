@@ -1,17 +1,22 @@
+<h1>Dare to Consent</h1>
+
 <h2>Would you play Spin-the-Bottle if it only chose people who WANT to kiss each other?</h2>
 
-In **Dare to Consent**, you choose a two-person dare from the menu, then privately collect consent cards to see who might join you:
+<p>Choose any dare from the menu, then privately collect consent cards to see who might join you.</p>
 
 <p align="center">
-  <img src="https://github.com/DaringGames/DareToConsent/blob/main/promo%20art/Consent%20Card%20Examples.png?raw=true" width=800>
+  <img src="https://raw.githubusercontent.com/DaringGames/DareToConsent/main/promo%20art/Consent%20Card%20Examples.png" alt="Three sample consent cards: Yes Please, No Thanks, and Yes to the dare and extra challenge" width="800">
 </p>
 
-If you do the biggest dare on the menu, you get to choose the next even bigger dare. The dares keep escalating until your group reaches their limit.
+<p>Choose only the dares you want, with the players you want. No matter how shy or wild your players are, this game will give everyone exactly what they want.</p>
 
-**You can Play Right Now**
+<h2>Print and play</h2>
 
-Play online at [DareToConsent.com](https://daretoconsent.com) or
+<ol>
+  <li><a href="https://raw.githubusercontent.com/DaringGames/DareToConsent/main/Cards/HomePrinting.pdf">Download the cards</a> and print them two-sided on US Letter paper at Actual Size (100%), flipping on the long edge. The deck includes the instructions and dare menu.</li>
+  <li><a href="https://raw.githubusercontent.com/DaringGames/DareToConsent/main/PDFs/InstructionsBooklet.pdf">Read the instructions</a>, cut out the cards, and gather 3–17 players.</li>
+</ol>
 
-Print our [custom game cards](https://github.com/DaringGames/DareToConsent/blob/main/Cards/HomePrinting.pdf?raw=true), read [the instructions](https://github.com/DaringGames/DareToConsent/blob/main/PDFs/InstructionsBooklet.pdf), then gather your most adventurous friends and give it a try. How far will your group go? Please let us know your experience and suggestions!
+<p>For a tuck box, <a href="https://raw.githubusercontent.com/DaringGames/DareToConsent/main/Box%20Art/BoxArtHomePrinting.pdf">download the box template</a> and print it two-sided on cardstock at Actual Size (100%).</p>
 
-If you want a tuck box to put your cards in, print [this file](https://github.com/DaringGames/DareToConsent/blob/main/Box%20Art/BoxArtHomePrinting.pdf?raw=true) double-sided onto cardstock
+<p>We do have an online version of this game, but people report getting distracted on their phones playing it. Playing the physical card game is what we recommend. You can try the online version here: <a href="https://daretoconsent.com/playonline">daretoconsent.com/playonline</a></p>

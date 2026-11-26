@@ -11,7 +11,7 @@ async function dismissAgeGate(page) {
 }
 
 async function createRoom(page, name) {
-  await page.goto('/');
+  await page.goto('/playonline');
   await expect(page.locator('#create-name')).toHaveCount(0);
   await page.locator('#choose-create').click();
   await expect(page.locator('#create-name')).toBeVisible();
@@ -63,7 +63,7 @@ async function uploadTinyAvatar(page) {
 }
 
 async function joinRoom(page, code, name) {
-  await page.goto(`/#${code}`);
+  await page.goto(`/playonline#${code}`);
   // Wait for the asynchronous room preview before filling the profile form.
   await expect(page.locator('.setup-screen > p')).toContainText('Alice');
   await expect(page.locator('#join-name')).toBeVisible();

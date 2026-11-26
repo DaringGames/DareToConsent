@@ -110,7 +110,9 @@ echo "${YEL}==> Uploading source (online/ only) to ${REMOTE}${NC}"
 # Use --progress for compatibility with older rsync versions
 rsync -az --progress -e "ssh ${SSH_OPTS}" --delete \
   --exclude ".git" --exclude "node_modules" --exclude ".DS_Store" \
+  --exclude ".env*" --exclude ".avatar-cache" --exclude "tmp" --exclude "test-results" \
   ./online/ "${REMOTE}:${APP_DIR}/src-tmp/online"
+rsync -az -e "ssh ${SSH_OPTS}" README.md "${REMOTE}:${APP_DIR}/src-tmp/README.md"
 
 echo "${YEL}==> Preparing release on remote host${NC}"
 ssh ${SSH_OPTS} -T "${REMOTE}" APP_DIR="$APP_DIR" bash -s <<'EOSSH'
@@ -123,15 +125,16 @@ sudo chown -R "$(id -un)":"$(id -gn)" "${APP_DIR}"
 mkdir -p "${APP_DIR}/releases" "${APP_DIR}/shared"
 ts="$(date +%Y%m%d%H%M%S)"
 mv "${APP_DIR}/src-tmp" "${APP_DIR}/releases/${ts}"
-ln -sfn "${APP_DIR}/releases/${ts}" "${APP_DIR}/current"
+
 
 if ! command -v node >/dev/null 2>&1; then
   echo "Node.js not found. Install Node 20.x on the instance before deploying." >&2
   exit 2
 fi
 
-cd "${APP_DIR}/current/online"
+cd "${APP_DIR}/releases/${ts}/online"
 npm ci --omit=dev
+ln -sfn "${APP_DIR}/releases/${ts}" "${APP_DIR}/current"
 EOSSH
 
 echo "${YEL}==> Staging runtime configs (PM2 ecosystem, Nginx vhost)${NC}"

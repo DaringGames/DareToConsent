@@ -1,0 +1,4 @@
+reportlab>=4.0,<6
+Pillow>=9
+numpy>=1.26,<3
+pypdf>=6,<8

@@ -1076,7 +1076,26 @@ app.use(AVATAR_LOCAL_ROUTE, express.static(AVATAR_LOCAL_DIR, {
     res.setHeader('Cache-Control', 'private, max-age=28800');
   }
 }));
-app.use(express.static(path.join(__dirname, '../public')));
+const publicDir = path.join(__dirname, '../public');
+// The README is trusted, checked-in HTML shared by GitHub and the print landing page.
+const printGameReadme = fs.readFileSync(new URL('../../README.md', import.meta.url), 'utf8');
+app.get('/', (_req, res) => {
+  res.set('Cache-Control', 'no-cache').type('html').send(`<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dare to Consent</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/print-game.css">
+  <script defer src="/print-game.js"></script>
+</head>
+<body><main>${printGameReadme}</main></body>
+</html>`);
+});
+app.get('/playonline', (_req, res) => res.sendFile('index.html', { root: publicDir }));
+app.get('/index.html', (_req, res) => res.redirect(302, '/playonline'));
+app.use(express.static(publicDir, { index: false }));
 app.get('/health', (_req, res) => res.json({ ok: true }));
 
 const ADMIN_TOKEN = process.env.DTC_ADMIN_TOKEN || null;

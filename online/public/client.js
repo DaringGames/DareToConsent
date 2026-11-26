@@ -1540,7 +1540,7 @@ function profileMenuHtml(room){
 }
 function lobbyView(){
   const r = state.room;
-  const url = `${location.origin}/#${r.code}`;
+  const url = `${location.origin}/playonline#${r.code}`;
   const connectedCount = (r.players || []).filter(p => p.connected !== false).length;
   const canProceed = connectedCount >= 3;
   const actionLabel = canProceed ? (r.paused ? t('resumeGame') : t('startGame')) : `<span class="spinner" aria-hidden="true"></span><span>${t('waitingForPlayers')}</span>`;
@@ -2138,7 +2138,7 @@ function wireProfile(){
     await uploadSelfie(e.target.files?.[0]);
     e.target.value = '';
   });
-  $('#add-players')?.addEventListener('click', () => showInviteOverlay(`${location.origin}/#${state.room.code}`));
+  $('#add-players')?.addEventListener('click', () => showInviteOverlay(`${location.origin}/playonline#${state.room.code}`));
   $('#leave-game')?.addEventListener('click', async () => {
     if (!await showConfirm('Leave this game?', { confirmText:t('leaveGame'), cancelText:t('cancel') })) return;
     socket.emit('room:leave');
@@ -2509,7 +2509,7 @@ function renderQr(){
       const el = $('#qr');
       if (!el) return;
       const fn = m.renderQRCode || m.default;
-      if (fn) fn(el, `${location.origin}/#${state.room.code}`, { size:220 });
+      if (fn) fn(el, `${location.origin}/playonline#${state.room.code}`, { size:220 });
     })
     .catch(() => {});
 }

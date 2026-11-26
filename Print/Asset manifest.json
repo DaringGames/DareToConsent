@@ -1,0 +1,797 @@
+{
+  "date": "2026-11-24",
+  "exports": [
+    {
+      "file": "Cards/HomePrinting.pdf",
+      "bytes": 104733865,
+      "sha256": "d99f6da45fc38f54366bee76fe68ff56dad3f491c661eb6aa6d590d6eca7da81",
+      "variant": "GitHub upload; 800 ppi JPEG 4:4:4; four menu/text faces lossless"
+    },
+    {
+      "file": "Cards/Dare Menu Cards/DareMenuBack-bleed.png",
+      "bytes": 4956164,
+      "sha256": "015df05046988e95e3d9937ec4b855e88717b2c32c303c40b7664374836f57b9"
+    },
+    {
+      "file": "Cards/Dare Menu Cards/DareMenuFront.png",
+      "bytes": 3008789,
+      "sha256": "fed58bdf469fd44cf4d09308e5117688a6ac554d832783fe45fc3743b61c3c80"
+    },
+    {
+      "file": "Cards/Dare Menu Cards/DareMenuFront-bleed.png",
+      "bytes": 4988363,
+      "sha256": "654af43933086d391d3e1979813e6956db4dceeccfca876d01291c24e540e46d"
+    },
+    {
+      "file": "Cards/Dare Menu Cards/DareMenuBack.png",
+      "bytes": 2974542,
+      "sha256": "10492c6e5b26af52b40f5ff5b4e006d581db024772de97e054a04244666ae16a"
+    },
+    {
+      "file": "Cards/Text Cards - Full Bleed/Instructions.png",
+      "bytes": 1985516,
+      "sha256": "ffbc039a9f42537f2ad961c8c1224ffbaecbd7c42cb0091042ba2038ba146542"
+    },
+    {
+      "file": "Cards/Text Cards - Full Bleed/Dedication.png",
+      "bytes": 555402,
+      "sha256": "23abbba8e67d55f6523d4d09bc9dcba74c268164e127a89c2ab1b840238f779d"
+    },
+    {
+      "file": "Cards/Text Cards/Instructions.png",
+      "bytes": 1950668,
+      "sha256": "6a1047aed67482c729690c458f4504cd7f7934f317c02f5818d7070d3c3ebf17"
+    },
+    {
+      "file": "Cards/Text Cards/Dedication.png",
+      "bytes": 535403,
+      "sha256": "dcc81cf53d60fbfbf1b37d68e10e997ddd743cf2cc474637e096d115dbeeb25f"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/DkGreen.png",
+      "bytes": 8305099,
+      "sha256": "6969d00de22f97fe332856449b44be47c5096af9b99c8ca81d5b3e8b996d9804"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Yellow.png",
+      "bytes": 9306671,
+      "sha256": "d648bd31000b620de8673927652a74a05154c6b63bce976b878e95ac4f1ea130"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/LtBlue.png",
+      "bytes": 8113049,
+      "sha256": "bc93144314a006ca6876949986bae013730bd0fb2663957d30e30659e2b15899"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Pink.png",
+      "bytes": 8790634,
+      "sha256": "de2e831c2f652ccaf5b6bb6b4fde307cd481f1d33597f5c42531d88c97e9eb76"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Blue.png",
+      "bytes": 8953313,
+      "sha256": "fc391d8177cf985a9324110eddfde0dbe6e1602f826f3917b0990ba095c6fd3f"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Black.png",
+      "bytes": 8061336,
+      "sha256": "f72c81251cf265f84b158baeba0cbc56893a35dc10752609bfb3a08a9110c3c4"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/DkRed.png",
+      "bytes": 8825162,
+      "sha256": "021309ef4124b7a5d66fd189e290c4202822ec7b720d6c53f9ea5ccf2f15590f"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Lavender.png",
+      "bytes": 8454768,
+      "sha256": "d2d266c3fdffaf8c7b1092fa6c5f9e77ae561c019c9c90a33601396f90ad4ce9"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Orange.png",
+      "bytes": 9014543,
+      "sha256": "a424ddf2c31bbe5069cfe7b497979e1a2c9d247d067ac70026c4423bd9b9b7f9"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Green.png",
+      "bytes": 8685742,
+      "sha256": "ddc6499deebf7ef9fc46e259a608989b0b8f9df50b824b03d8f2569e36b3df44"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Silver.png",
+      "bytes": 9179364,
+      "sha256": "6b918d8d3cf7a3a51c0f5954ff8645c7577e3b0e24c96aeaf24b4878e5fa47b8"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/DkBlue.png",
+      "bytes": 8109842,
+      "sha256": "cbaf6bbbfa8645ff45e3e062f2ad1fddee7542557159b3e9746ab33f95963bc8"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Grey.png",
+      "bytes": 7226028,
+      "sha256": "18bf8ebc917a5acf0513b598187c701d9e5646786676db3920fa35df0c599cd2"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Brown.png",
+      "bytes": 8633365,
+      "sha256": "a19040b0d5b4c54e4e649cf548d0b1d0ade9b90f7059d4764ffed0db71b4f89b"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/White.png",
+      "bytes": 7924896,
+      "sha256": "7f52d8b7c840e308b672d122c45544616d42787b8cdd9b304440a93a06528a15"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Red.png",
+      "bytes": 9736480,
+      "sha256": "23ac4e9f45cbc3464819e9fa80005c9b6a72f6df241b274a584ff79bc97bd8eb"
+    },
+    {
+      "file": "Cards/Consent Cards/Yes Please Cards/Purple.png",
+      "bytes": 8596548,
+      "sha256": "3d8db0cfb7b3fd5da290b01c1498df87a1c53b9f98fd9a3b573b4c5f87c57c24"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/DkGreen.png",
+      "bytes": 8271368,
+      "sha256": "182da72b6cdc03dbe1ba2e3afcd3edc77fe9dde6875d73f778a3bd8caf8bbaf5"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Yellow.png",
+      "bytes": 9650071,
+      "sha256": "ea6373ccf7e458d9020295fc9098452a2936994aa487a52ae52d3f949db3e963"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/LtBlue.png",
+      "bytes": 8432841,
+      "sha256": "a339c113f3d0e90200dbe417982189cc49c9b9ade857af87120c9e1f7dfcf4a9"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Pink.png",
+      "bytes": 8732110,
+      "sha256": "4981b3e5ba3512d81ce05394aa1f7571e38aea5b16919aade55d87c3b3efe391"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Blue.png",
+      "bytes": 8965387,
+      "sha256": "715ff1be189ba4ec0f7970468b55a1359957a5ae0bd9d531bd53e048b2bbad19"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Black.png",
+      "bytes": 8387740,
+      "sha256": "17a35c63e41b68861b966bde597d26857e51e53e04d0fa6e78add24d9bf1fa08"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/DkRed.png",
+      "bytes": 8869998,
+      "sha256": "ee5e9f3ea1f3a0e8e667b334b22226e503cf7c2c1b411ed6e37ea6d5ed090403"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Lavender.png",
+      "bytes": 8530126,
+      "sha256": "bc5cc9ae2e794a45ae8e47cf0fee8a9e95fe49552713fcb131e5a9cda0c8791e"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Orange.png",
+      "bytes": 9136207,
+      "sha256": "bfd3021563ab40009ab318f7959a777da53216a97cbda29513db07c69fbe0e90"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Green.png",
+      "bytes": 8526957,
+      "sha256": "3b75ce61a61ad8103557608811f78ba58ebc5bffd812cf36080fd3e8605297f0"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Silver.png",
+      "bytes": 9428624,
+      "sha256": "1692ac6db442aa7a48a47f1d245096bf7a06b8e016e64899143e3d9e9bacb264"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/DkBlue.png",
+      "bytes": 8439644,
+      "sha256": "0886b4ab1f3e84d1599dbf5c7b54a27b3d2a9ac74e6a108f433089b605f81df5"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Grey.png",
+      "bytes": 7465227,
+      "sha256": "8c3dcb82730bff42a8aaed7437dc327fcb6715d161dc7ce5cdde2a2c266937e0"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Brown.png",
+      "bytes": 8862472,
+      "sha256": "aea68de46bbb785aabe4e06d97f399a7c9211ef4283ebcd94f7cda2a326749ed"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/White.png",
+      "bytes": 8326139,
+      "sha256": "40c9c6b80e0d767c74734573815708caa90afea957db46884002ac900c6b3f86"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Red.png",
+      "bytes": 9558898,
+      "sha256": "5efc6bdc4d7a19481a1939c8021d1cccdc6f340b2d2bb01bfdc0a4726ea72b52"
+    },
+    {
+      "file": "Cards/Consent Cards/No Thanks Cards/Purple.png",
+      "bytes": 8618292,
+      "sha256": "8dc8c22cefa1d6306463d6a07c40ac69e6e4d233b4ffaf11e9a96870e414eda9"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/DkGreen.png",
+      "bytes": 8294023,
+      "sha256": "0f468062b7677307054662ce580640f5286c3fd7ac1f2bbe4a642dac05166ea4"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Yellow.png",
+      "bytes": 9823205,
+      "sha256": "992d017ccf01887e74f91352b4d56e28f78d77e37818c9a06c48f876ebd26936"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/LtBlue.png",
+      "bytes": 8517653,
+      "sha256": "a542c2553d88fbcffc79b101092885acffef86616020a9e916ce25645630a14c"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Pink.png",
+      "bytes": 9091665,
+      "sha256": "62713308ed10c0ed6052eb476b75c5c97d18b7de611e24a9fc15910d8ba98112"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Blue.png",
+      "bytes": 8822411,
+      "sha256": "0f3afab0be976e82a120dbcf81d13bc92845c5dacdf2c9ca2bd758d8477c1baf"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Black.png",
+      "bytes": 8251002,
+      "sha256": "eb74410e08115f63ed2ff966872d2c689491d34b2f7d2553f4f1a1e2d1f04436"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/DkRed.png",
+      "bytes": 8918067,
+      "sha256": "f6e7240b0de86b234725da15e3d204c1e0d66e24cb051d5c295d83a8f0447f0f"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Lavender.png",
+      "bytes": 8360763,
+      "sha256": "ec5eb791ffeef11a9f2f6f3a752f9e73ba85198457ccadf5a76989c8cb2be78c"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Orange.png",
+      "bytes": 9140529,
+      "sha256": "346ff22061816acd6db4482a7b3ed8daa92825f8e2bb0d32ffbefb625db2ff6f"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Green.png",
+      "bytes": 8487495,
+      "sha256": "a0c95b51746817c16116bde0c062aabe44e205f22f75fe293dbac29fa15e3fee"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Silver.png",
+      "bytes": 9241162,
+      "sha256": "5d9b947981d092ce5447d80fa3f0361364f9511b2d0b2568ac622e80c3daae1a"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/DkBlue.png",
+      "bytes": 8251081,
+      "sha256": "78ea9fbab42876c3ad8940612a0f5e0978463e9bb61189a056bacf082133cd8f"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Grey.png",
+      "bytes": 7563791,
+      "sha256": "c1953dd58ca49269aeea66f5b66736e7d7fdc60ea06d94679a02f9426c3b0f30"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Brown.png",
+      "bytes": 8808543,
+      "sha256": "ac497f7ed84581a25a4b997ac8ec2efebd325ee5d39fc6c43ab15f13640bb531"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/White.png",
+      "bytes": 8509938,
+      "sha256": "5d8994f5c8e1088a50b351eccbaba56c5f1d8704db9c8601ea665a21d8f42050"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Red.png",
+      "bytes": 9761145,
+      "sha256": "52373b3b9622a116a2ccd703b5d0d3224fe3528af40639a0c0701faf6d12ea46"
+    },
+    {
+      "file": "Cards/Consent Cards/Heck Yes Cards/Purple.png",
+      "bytes": 8752837,
+      "sha256": "72714782b8ddf75f4166661d0eaea387b27bfb623f290b64d469f38f02745849"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/DkGreen.png",
+      "bytes": 8050638,
+      "sha256": "8ef47be717236fb6b8ade357165c85e4505864c82d9b939863b026d443629e2e"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Yellow.png",
+      "bytes": 9263674,
+      "sha256": "2b302ea0523df075257c86a1a5315b6ddb05cb0baeb5ddc9570f0c448950bc9d"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/LtBlue.png",
+      "bytes": 7751517,
+      "sha256": "df286522b811a3924771912cf348e1db739fb620a3747404bb125f3845aa7766"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Pink.png",
+      "bytes": 8365617,
+      "sha256": "51418669689e9128ab6f5122ec893a9aea0082260ad7210281a27d3cf0f586f1"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Blue.png",
+      "bytes": 8594076,
+      "sha256": "d36a8ec8341f95683c42c34aa1b11712129cb6a9e04260d69cae5f48e54e7fb5"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Black.png",
+      "bytes": 8027723,
+      "sha256": "0157d7e4c297618165f11dbd37992765377cbbe6772d6b17d68c21b849ad2c56"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/DkRed.png",
+      "bytes": 8397418,
+      "sha256": "921d65ec2ea1d6e95bee0cf14f94b5dceaf3595fdee3204643a1bf3cd2271b59"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Lavender.png",
+      "bytes": 8077161,
+      "sha256": "1d1e16e909d06a5f319058863765f510cbf3d4b46e64e9f1aceb81b2d55ca430"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Orange.png",
+      "bytes": 8638227,
+      "sha256": "86999477634e899e3f88b58ededb60bee19154136c69260e4488005c1c2481e1"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Green.png",
+      "bytes": 8237591,
+      "sha256": "bd30f30103ebdf50ebfa8b343f1d3a823f71e6b36be800db848bf8f3514442e0"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Silver.png",
+      "bytes": 8693399,
+      "sha256": "fe4890d2960740fd77aeb13268349a8bcdfe865ba08b4fc31984715fefd90afb"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/DkBlue.png",
+      "bytes": 7738946,
+      "sha256": "49b7ae46e612286caa61f7ac37275b01fd33d980057195481b717509f33e2468"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Grey.png",
+      "bytes": 6691513,
+      "sha256": "6ca6ce3f807db57452559ad57c370514c968dc1bf9b0981baed07e2fe57f19e8"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Brown.png",
+      "bytes": 8224405,
+      "sha256": "f17c86f66714e8f380b80ee26be88f8fdd052b66cdd662e5b27828ad2031679d"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/White.png",
+      "bytes": 7488377,
+      "sha256": "6b2987a6859f758f3d68be82539188c9c3daefd8280588cfc0f0f41223954645"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Red.png",
+      "bytes": 9560775,
+      "sha256": "baca81a8458336474cd02c4774a9570b3bc14cefcce232e542ff9609ab51c59a"
+    },
+    {
+      "file": "Cards/Consent Cards/Card Backs (3 of each)/Purple.png",
+      "bytes": 8116722,
+      "sha256": "946261fb31dd299b919af29efc9f45e74e3b01399a2e676e0a6375d7bdfff2d8"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/DkGreen.png",
+      "bytes": 9749518,
+      "sha256": "dfc95330652818fe107438cf8c4a4daf1a080117919cf1dfeb6b5d19dc367631"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Yellow.png",
+      "bytes": 10773890,
+      "sha256": "6d4406cc450933e80e17deb98d83b34dc23e23f6d17d48ebe39bdc86bb02057d"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/LtBlue.png",
+      "bytes": 9473714,
+      "sha256": "e085f81eb5bcc16235ad660a6fc4a176e55c2774ac8c1d8f598538904b38253c"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Pink.png",
+      "bytes": 10175783,
+      "sha256": "9577527bcee07afb7e16c2bc41aef9231e0884e46e2e0bb2056e9425d9ced030"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Blue.png",
+      "bytes": 10343953,
+      "sha256": "15872db0173f5bb6ef837a9bcffe00e4ab4d06b26ee6b9b4e12bafc67e5d4ba2"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Black.png",
+      "bytes": 9257116,
+      "sha256": "1108dfe5cb45d3b2f4f1e3c43a25ea9f19915c55d203de9cbdb5e63c620398cd"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/DkRed.png",
+      "bytes": 10273876,
+      "sha256": "7c52546fdcdadee27bc93e99db3624896bf30b04c5e807f19de6515ea5f74eca"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Lavender.png",
+      "bytes": 9852810,
+      "sha256": "57b9fca872fa4bfd9631212e133c2decbf530d897dc91a6d516ef97b4bc28976"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Orange.png",
+      "bytes": 10410099,
+      "sha256": "c41596ef392e6f06aef46d1662141c6f9ab7758d1f3c375ea6ad2ed597c09efe"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Green.png",
+      "bytes": 10107729,
+      "sha256": "2d063cbe5d9150873b40c5413ecc27dab5642e2e2953acd3be69249ac49716cd"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Silver.png",
+      "bytes": 10609914,
+      "sha256": "2de6c1ea33f4da7db67605a9d1d1431d57bdccde0dbf9599836133c195419212"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/DkBlue.png",
+      "bytes": 9525147,
+      "sha256": "3ce1800c1302f373d09f7b4a3e254f746139b1cbb71262fc0060922038c8fce8"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Grey.png",
+      "bytes": 8441665,
+      "sha256": "d0db3715fa124ffac73ba94bd85eed382b8ab9bd384b99c105ae97c1f6cc7ae1"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Brown.png",
+      "bytes": 10026500,
+      "sha256": "ede4db2ecab40c16a845d4ad1c47f9cad99f6e6372e9ab8684eec4d41c2709fa"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/White.png",
+      "bytes": 9325975,
+      "sha256": "4e66c7306eb70003de27f390108bcde91af5dc82cb60e5cb1fcd4b8b62d23f1a"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Red.png",
+      "bytes": 11324466,
+      "sha256": "e84fd7dbe4e4f1bd87924c084617c098dd25072a62b2b57d475597f5f19acace"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Yes Please Cards/Purple.png",
+      "bytes": 9975563,
+      "sha256": "ae8b3d5f38b05cbb61c52c2be5eac0dfcaa786491116c704d740b49ada5580b2"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/DkGreen.png",
+      "bytes": 9716337,
+      "sha256": "eeec8d1b806afcfffdbe3f1ba2e8ef983894ff1baeb5053110678c29ed3b5130"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Yellow.png",
+      "bytes": 11119201,
+      "sha256": "bc2723626153758f43cf7d30d840643898ef4e2c4fc2c3bffd33c99c9c136ab0"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/LtBlue.png",
+      "bytes": 9793414,
+      "sha256": "bfa3a27edddf18a6771bb3da52341d6d3f7733f0dbc178033144aa7341a48e6f"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Pink.png",
+      "bytes": 10112793,
+      "sha256": "7fb9d77a803ab66ac0c262fa938011f3d0abd3a521850854d9e2344bb0c80bc0"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Blue.png",
+      "bytes": 10347486,
+      "sha256": "600d1e575ea7faa806b485ffa2702334364467aad6c7ac48ef0897985f614ba8"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Black.png",
+      "bytes": 9581385,
+      "sha256": "97a4531ad7bbc5fa03bc50d79bb85eb6906f7060bca48457ac7626b00f0a176f"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/DkRed.png",
+      "bytes": 10311198,
+      "sha256": "1e3fa64c68930235daf17bc0a7cb52dc684c15b54b180826a42b850bcc81dd9f"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Lavender.png",
+      "bytes": 9921627,
+      "sha256": "68ea340f90257e3d062454590ea1e6595ddd92929c1611563b6a20a5b29f5da8"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Orange.png",
+      "bytes": 10532550,
+      "sha256": "50f027623b180638d25ad81f8ba2173e8e4a4dbeeaf9e969771c4e53872ae04a"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Green.png",
+      "bytes": 9935800,
+      "sha256": "457ad4fda9d733fd6dcc69d402e25a1b44f53b2e621589e323f9a789efd68e2f"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Silver.png",
+      "bytes": 10864885,
+      "sha256": "548108b6402d21601fb6a198e90cc0d22fac2328b24cbb3dfc47fd7359b658ba"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/DkBlue.png",
+      "bytes": 9852286,
+      "sha256": "bcfbbae2fc52200d96412e04b90662529a4cfb21e28a4b77b5f6854284102e38"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Grey.png",
+      "bytes": 8688500,
+      "sha256": "837fed050c50a520214d28216a17cb763d1f3e73c24281738b75a878ecfe380c"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Brown.png",
+      "bytes": 10262245,
+      "sha256": "567c22c737a42f1abd14e91b079426406e189b485ff11b703939de2434df4ff2"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/White.png",
+      "bytes": 9734519,
+      "sha256": "b1b4f8caf4a5145f9d54a2b936c93c5f3c72af592fcecf4b6f3cec43c3ea746d"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Red.png",
+      "bytes": 11133021,
+      "sha256": "72707417a9b82f5dd28011efeaaf364554664989423196922c6625ed6e45c1fb"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/No Thanks Cards/Purple.png",
+      "bytes": 9988555,
+      "sha256": "99f6ba71dc8bc0190b52de1e12255c5a0e7c12ddee7240d6347b3162b9773a9f"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/DkGreen.png",
+      "bytes": 9749822,
+      "sha256": "79faa64bcf9f462a1cbb2a9446d1b2d0bdcdef3f698fb8a9bada51ae07d164f1"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Yellow.png",
+      "bytes": 11311033,
+      "sha256": "32b3d8f42a93f79cf9c384faa2fa03af5b6c4526c0076fb1be7282b8fc92a65d"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/LtBlue.png",
+      "bytes": 9881598,
+      "sha256": "fe7f2d14a5bebdcc02be94a65c690b482b69c9c1c569e22cabbdad94eb51bc65"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Pink.png",
+      "bytes": 10481176,
+      "sha256": "e0b514f3442f80e5d638a9d36652662d95f1b1f572cecb6f926cca83a0d03062"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Blue.png",
+      "bytes": 10202875,
+      "sha256": "7bb3e63a54b42abdcc0fbdfc7d3150b4b0bc6118d30c84d159c96feac72161bc"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Black.png",
+      "bytes": 9447588,
+      "sha256": "2fd6bc467e36453a7c92205f2f67933f37d3821a8d5772d50b2d3ff16f0a2cb7"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/DkRed.png",
+      "bytes": 10360657,
+      "sha256": "cc237e0bd0230c5beab530282dd748a0503fc1e656115e39bdcc3d765129f691"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Lavender.png",
+      "bytes": 9749077,
+      "sha256": "dece472bf6fbf6c58426d16c5a76fc225f16c9fd02c0dcd05a861dd2fa37c7f7"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Orange.png",
+      "bytes": 10539873,
+      "sha256": "ebd550be74b025f835277ca71f48b29d7f90af443e516ee5d3e93d05abe0087f"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Green.png",
+      "bytes": 9900093,
+      "sha256": "c9e0f8aaf9117b82bd611693e26193182f0d49521e052efd452fff82db9467c9"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Silver.png",
+      "bytes": 10676040,
+      "sha256": "c5f7b7a4cdbd0008053e365ee0334079ffb51d53c3040dcf12a78e2fc429dc43"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/DkBlue.png",
+      "bytes": 9668853,
+      "sha256": "6d35dc2ba637938886a4d56af10819648169e764ff6554bcb96945018e5dcac2"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Grey.png",
+      "bytes": 8782465,
+      "sha256": "a8964364cfa726405c4760f98f71ed84064fceae26c3cc07ec2b9378e073738c"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Brown.png",
+      "bytes": 10217048,
+      "sha256": "8683e724c171d79505226bb7866e0a92ff15b1a0eae5d25e955fccaad0399c9d"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/White.png",
+      "bytes": 9912508,
+      "sha256": "5d1469069e9cf17b5ee352f3d8a4e98f8d981d904fc72eae0b06adf714e6ab9f"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Red.png",
+      "bytes": 11351787,
+      "sha256": "d6b2f7cfc8201a252c34e621bb5a5d0278da6393d3567e538e83d3ae9517b5f2"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Heck Yes Cards/Purple.png",
+      "bytes": 10131730,
+      "sha256": "e45494a43c013c6e383a664862cb5f06e20ea6050d9f13d3c7fb71d6b11b9d93"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/DkGreen.png",
+      "bytes": 9469591,
+      "sha256": "a55230a22e7d30aa3c7b52e39de04ccc46af54e35fd25511ecf9992d611434c6"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Yellow.png",
+      "bytes": 10926634,
+      "sha256": "ec36104d729f889158cd0d21d57cde26744755aaadb108470682636bec2aa484"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/LtBlue.png",
+      "bytes": 9054242,
+      "sha256": "f85bcf80df4b8653b62916d9ef60a47cebc0b2548e0ce6639415ef504ba97d48"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Pink.png",
+      "bytes": 9708593,
+      "sha256": "a5652223c87b1541a7ee5aefccc37b76510cb0454de9691fddcf8cb5557d6e7e"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Blue.png",
+      "bytes": 9948192,
+      "sha256": "450f5e8f00e1fe168ee97d9ccf2c31fc8412f093ab3b0b4a24123946cc75295b"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Black.png",
+      "bytes": 9703769,
+      "sha256": "4ce803d0f8c4ae8f41f69c6d0d978d2d261be7ef5f2d0a7a91d5eeb30ab18b9f"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/DkRed.png",
+      "bytes": 9788753,
+      "sha256": "03996073be43acfcb87b60856bf569ff038052137d0acc93907fba845993ff80"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Lavender.png",
+      "bytes": 9414664,
+      "sha256": "ae93dd11fcea45db4d50fdadbdab52dcec6dc84f8a1d9525b306c046548d8337"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Orange.png",
+      "bytes": 10004229,
+      "sha256": "82fad6eef0764f601be6d870a1277f0b2574a178850ba21882aa36a9d6700a8b"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Green.png",
+      "bytes": 9619871,
+      "sha256": "fe3c7db18f9e8ec9799d345b69538684f76ee893668e32bcc6b1d0f8ceec3670"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Silver.png",
+      "bytes": 10074541,
+      "sha256": "d0d93f81af9e634473bb3be9689c102d6f3ee6b1af10366384e0b29bec03a274"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/DkBlue.png",
+      "bytes": 9099052,
+      "sha256": "0de7be4b2f42420c5bd740a41c1c261d008031fed74628af5d11df8206359669"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Grey.png",
+      "bytes": 7783916,
+      "sha256": "267ff5e4e5f7cde753b48f73f7c0133fdd37ea4fcd74cf4c127b23bb07340c78"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Brown.png",
+      "bytes": 9584671,
+      "sha256": "ec7107be5b1fdc71088dcd7b8cb3a8fc4e3b5069b18fe3cbb8f7b8c04b738679"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/White.png",
+      "bytes": 8839880,
+      "sha256": "f72e5cac380e41fd36c25b0d3e6b9c43926069092c882d83c5e916f51aab2616"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Red.png",
+      "bytes": 11210855,
+      "sha256": "8dc15be4ef673b2637b9f40bb5c447f28025ee00af5fa8c7cc595fac38c1d4e2"
+    },
+    {
+      "file": "Cards/Consent Cards - Full Bleed/Card Backs (3 of each)/Purple.png",
+      "bytes": 9441713,
+      "sha256": "2a35b7036ec4be13cd536a4ec67835a141430cc348237d3825af86bcdcbf448c"
+    },
+    {
+      "file": "Box Art/BoxArtInside.png",
+      "bytes": 476349,
+      "sha256": "3b714be21244ef5d6ebec0be53e1646d40e5341f4ac76660eb74fb77099700da"
+    },
+    {
+      "file": "Box Art/BoxArtOverlay.png",
+      "bytes": 43063952,
+      "sha256": "adeae84c8d347aa5293d36c198d8b17f732cfe4aa222638b39d8369454fe9ac4"
+    },
+    {
+      "file": "Box Art/BoxArtHomePrinting.pdf",
+      "bytes": 50955854,
+      "sha256": "2db1a0ad01367964a785ae3af1064143933f0b9f147c6909ca2aa3a78b1faa42"
+    },
+    {
+      "file": "Box Art/BoxArt.png",
+      "bytes": 44118827,
+      "sha256": "fa96b09d1def5bb9932cec7d2fa564cdb8009bcf623280c84c8a72f6638dedf8"
+    },
+    {
+      "file": "PDFs/InstructionsBooklet.pdf",
+      "bytes": 1976238,
+      "sha256": "220fc2d51788d6224933d1a63421370dcbc5aa1099271238db52f6773e2f47cc"
+    },
+    {
+      "file": "promo art/Shop Ad.png",
+      "bytes": 89585,
+      "sha256": "384499b95f4cd9bd3f03529ff07290426b42311edd1152547d50fb2268dcf56b"
+    },
+    {
+      "file": "promo art/Box Layout Preview.png",
+      "bytes": 3987453,
+      "sha256": "cf090069c8b2d0c71c9ed99abec901b6c8a7d6e301cedef56cae3157766d2aac"
+    },
+    {
+      "file": "promo art/Backdrop.png",
+      "bytes": 1891424,
+      "sha256": "d18d85d4f4ccf35719579fc929985723c66d5f0ec232c47a0d97bf524d599ee5"
+    },
+    {
+      "file": "promo art/Consent Card Examples.png",
+      "bytes": 5861383,
+      "sha256": "00f1cf4d68e4aa9c0ab56cfa6afd6a96c8aaa552cc597cfb2e7e2c4d605fdc1a"
+    },
+    {
+      "file": "promo art/Title Logo.png",
+      "bytes": 67125,
+      "sha256": "f3ab98257efac80d59fdfbdabc3109d95396c6f30a7a7e1051e1720b835b6422"
+    },
+    {
+      "file": "promo art/Designer Logo.png",
+      "bytes": 51964,
+      "sha256": "14fc5d5d7bbfc0f99396461ab55c781e89efc3ed6659eb1193c0cde21e624c42"
+    },
+    {
+      "file": "Logo White BG.png",
+      "bytes": 1790215,
+      "sha256": "b828818ee477d5455e8f179c86ad12eaf2332458116ce2ee55c89937ae044fc4"
+    }
+  ],
+  "lossless_home_master": {
+    "file": "original assets/2026 redesign/Print/HomePrinting-full-quality.pdf",
+    "bytes": 513136068,
+    "sha256": "f949ea0ed049ff19d1a7c98cb0ec1ede28dee9a82fcd56cdf5e93ef100996ad4"
+  },
+  "current_backgrounds": "original assets/2026 redesign/XCF pilot/Current backgrounds.json"
+}
