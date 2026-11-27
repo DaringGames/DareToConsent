@@ -1087,7 +1087,7 @@ app.get('/', (_req, res) => {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dare to Consent</title>
   <link rel="icon" href="/favicon.svg">
-  <link rel="stylesheet" href="/print-game.css">
+  <link rel="stylesheet" href="/print-game.css?v=cabaret-1">
   <script defer src="/print-game.js"></script>
 </head>
 <body><main>${printGameReadme}</main></body>
@@ -1095,6 +1095,8 @@ app.get('/', (_req, res) => {
 });
 app.get('/playonline', (_req, res) => res.sendFile('index.html', { root: publicDir }));
 app.get('/index.html', (_req, res) => res.redirect(302, '/playonline'));
+// Use the same artwork paths in the repository README and the landing page.
+app.use('/online/public/print-landing', express.static(path.join(publicDir, 'print-landing')));
 app.use(express.static(publicDir, { index: false }));
 app.get('/health', (_req, res) => res.json({ ok: true }));
 
